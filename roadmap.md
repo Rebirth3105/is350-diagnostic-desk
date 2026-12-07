@@ -1,0 +1,4 @@
+- [ ] Add Guided scan inputs and a result view that separates observations, hypotheses, and confirmation tests.
+- [ ] Add a bounded server-side AI Gateway function, grounded in the local DTC library and deterministic safety warnings.
+- [ ] Add focused tests and verify success/failure states in the preview.
+- [ ] Inspect and satisfy required route-specific page metadata.
